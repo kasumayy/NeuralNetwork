@@ -7,7 +7,8 @@ run main.cpp in release mode or otherwise it'll take forever to run, the MNIST d
 
 # example
 <img width="1154" height="478" alt="image" src="https://github.com/user-attachments/assets/88ffd71d-6fa3-49a3-88e5-9051e335bd5a" />
-## perfomance
+
+### perfomance
 - approximately 5 minutes runtime on release mode (3 epochs)
 - 94.27% accuracy achieved on mnist
 
